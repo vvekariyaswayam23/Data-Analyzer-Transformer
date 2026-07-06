@@ -12,7 +12,8 @@
 
 ## 📖 Project Overview
 
-The **Data Analyzer & Transformer Program** is a menu-driven Python application that demonstrates important Python concepts such as:
+-- The **Data Analyzer & Transformer Program** is a menu-driven Python application that 
+   demonstrates important Python concepts such as:
 
 - ✅ Functions
 - ✅ Built-in Functions
@@ -169,59 +170,67 @@ python "Functional Treat.py"
 
 ## 🏠 Main Menu
 
-![Main Menu](screenshots/menu.png)
+<img width="1034" height="182" alt="Screenshot 2026-07-06 182807" src="https://github.com/user-attachments/assets/0d2cb47c-e7e6-473d-9dc4-a3b1b9f5bd2c" />
 
----
+
 
 ## 📥 Input Data
 
-![Input Data](screenshots/input-data.png)
 
----
+<img width="1034" height="271" alt="Screenshot 2026-07-06 182856" src="https://github.com/user-attachments/assets/b9778ac1-ea52-4c12-955a-9266095b0172" />
+
+
 
 ## 📊 Data Summary
 
-![Summary](screenshots/summary.png)
+<img width="1039" height="233" alt="Screenshot 2026-07-06 182939" src="https://github.com/user-attachments/assets/ba522266-b207-4fa3-b6d5-226efadf7fb4" />
 
----
+
+
 
 ## 🔁 Factorial (Recursion)
 
-![Factorial](screenshots/factorial.png)
+<img width="1039" height="185" alt="Screenshot 2026-07-06 183123" src="https://github.com/user-attachments/assets/55f09888-5293-4fbb-86a5-ee58380eb4a7" />
 
----
+
+
 
 ## 🎯 Filter using Lambda
 
-![Filter](screenshots/filter.png)
+<img width="1037" height="209" alt="Screenshot 2026-07-06 183243" src="https://github.com/user-attachments/assets/7e48d627-0dd0-469e-9f62-86f4ad5ca616" />
 
----
+
+
 
 ## 🔃 Sorting
 
-![Sorting](screenshots/sorting.png)
+<img width="1039" height="252" alt="Screenshot 2026-07-06 183319" src="https://github.com/user-attachments/assets/158bd0a4-a169-438b-b307-e844dd4ba73d" />
 
----
+
+
 
 ## 📈 Dataset Statistics
 
-![Statistics](screenshots/statistics.png)
+<img width="1037" height="239" alt="Screenshot 2026-07-06 183352" src="https://github.com/user-attachments/assets/428bcdb8-160b-4508-a2ce-834de0f0f4f6" />
 
----
+
+
 
 ## ⚙️ Tracked Metrics (**kwargs)
 
-![Metrics](screenshots/metrics.png)
+<img width="1039" height="200" alt="Screenshot 2026-07-06 183436" src="https://github.com/user-attachments/assets/2cf383b5-d2b8-4b87-8352-fdb17dce74a9" />
 
----
+
+
 
 ## 👋 Exit Program
 
-![Exit](screenshots/exit.png)
+<img width="1032" height="266" alt="Screenshot 2026-07-06 183858" src="https://github.com/user-attachments/assets/460301c0-d375-4401-9727-b8f1e218598a" />
 
----
 
----
+
+
+
 
 # 🎥 Demo Video
 
@@ -314,10 +323,7 @@ Python Developer 🚀
 
 ---
 
-<p align="center">
+
 
 ### ❤️ Thank You for Visiting ❤️
 
-**Happy Coding! 🐍**
-
-</p>
